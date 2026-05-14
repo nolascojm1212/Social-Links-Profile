@@ -1,0 +1,124 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: inherit;
+}
+
+@import url("https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap");
+
+body {
+  font-family: "Inter", sans-serif;
+  background-color: var(--Grey-900);
+  color: var(--White);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  flex-direction: column;
+}
+
+p {
+  font-size: 14px;
+}
+
+a {
+  text-decoration: none;
+  color: var(--White);
+}
+
+img {
+  display: block;
+  max-width: 100%;
+}
+
+:root {
+  --Green: hsl(75, 94%, 57%);
+  --White: hsl(0, 0%, 100%);
+  --Grey-700: hsl(0, 0%, 20%);
+  --Grey-800: hsl(0, 0%, 12%);
+  --Grey-900: hsl(0, 0%, 8%);
+}
+
+.container {
+  width: 360px;
+  height: 550px;
+  border-radius: 14px;
+  background-color: var(--Grey-800);
+  text-align: center;
+  padding: 50px 10px;
+}
+
+.container img {
+  border-radius: 50%;
+  max-width: 25%;
+}
+
+.header-container {
+  gap: 10px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+}
+
+.header-container h1 {
+  font-size: 25px;
+  font-weight: 500;
+  margin-top: 10px;
+}
+
+.header-container h2 {
+  font-size: 15px;
+  color: var(--Green);
+  font-weight: 500;
+}
+
+.container p {
+  margin-top: 20px;
+}
+
+.container-btn {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  margin: 1.5rem;
+  gap: 10px;
+}
+
+.container-btn a {
+  width: 100%;
+  background-color: var(--Grey-700);
+  border-radius: 8px;
+  padding: 12px 0px;
+  font-weight: 550;
+  font-size: 14px;
+}
+
+.container a:hover{
+    background-color: var(--Green);
+    color: var(--Grey-800);
+}
+
+footer {
+  margin-top: 20px;
+  text-align: center;
+}
+
+@media screen and (max-width: 430px) {
+  .container {
+    width: 330px;
+    height: 520px;
+    
+  }
+}
+
+@media screen and (max-width: 320px) {
+  .container {
+    width: 300px;
+    height: 500px;
+    margin-top: 10px;
+    padding: 25px 10px;
+  }
+}
